@@ -1717,6 +1717,12 @@
   </footer>
 
   <script>
+    // Force scroll to top on refresh
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+
     // Banner & Top Info logic
     const demoBanner = document.getElementById('demoBanner');
     const topInfoBar = document.getElementById('topInfoBar');
