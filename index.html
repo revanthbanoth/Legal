@@ -846,12 +846,24 @@
     }
 
     .attorney-top {
-      height: 200px;
-      background: linear-gradient(135deg, #e8d5b0, #d4c090);
+      height: 280px;
+      background: var(--bg-cream);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 6rem;
+      overflow: hidden;
+    }
+
+    .attorney-top img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      transition: transform 0.5s ease;
+    }
+
+    .attorney-card:hover .attorney-top img {
+      transform: scale(1.05);
     }
 
     .attorney-bottom {
@@ -1213,24 +1225,24 @@
 
   <!-- SECTION 1 -->
   <div class="demo-banner" id="demoBanner">
-    ⭐ Demo Site by EasyWeb | Get your own website → <a href="https://myeasyweb.in"
+    <i class="fa-solid fa-star" style="margin-right: 5px;"></i> Demo Site by EasyWeb | Get your own website → <a href="https://myeasyweb.in"
       target="_blank">&nbsp;myeasyweb.in</a>
   </div>
 
   <!-- SECTION 2 -->
   <div class="top-info-bar" id="topInfoBar">
-    <span>📞 +91 98765 43210</span>
+    <span><i class="fa-solid fa-phone" style="margin-right: 8px;"></i>+91 98765 43210</span>
     <span class="info-divider">|</span>
-    <span>📧 consult@legaledge.com</span>
+    <span><i class="fa-solid fa-envelope" style="margin-right: 8px;"></i>consult@legaledge.com</span>
     <span class="info-divider">|</span>
-    <span>🕐 Mon-Sat: 9AM - 7PM</span>
+    <span><i class="fa-solid fa-clock" style="margin-right: 8px;"></i>Mon-Sat: 9AM - 7PM</span>
   </div>
 
   <!-- SECTION 3 -->
   <nav class="navbar" id="navbar">
     <div class="container nav-container">
       <a href="#" class="logo">
-        <span class="logo-title">⚖️ LegalEdge</span>
+        <span class="logo-title"><i class="fa-solid fa-scale-balanced" style="margin-right: 8px;"></i>LegalEdge</span>
         <span class="logo-subtitle">LAW FIRM</span>
       </a>
       <div class="nav-links">
@@ -1277,13 +1289,13 @@
           <a href="#cases" class="btn btn-outline-navy">View Our Work →</a>
         </div>
         <div class="hero-trust fade-up delay-2">
-          <div class="hero-trust-item">✅ 500+ Cases Won</div>
-          <div class="hero-trust-item">✅ 95% Success Rate</div>
-          <div class="hero-trust-item">✅ Free Consultation</div>
+          <div class="hero-trust-item"><i class="fa-solid fa-circle-check" style="color: var(--success-green);"></i> 500+ Cases Won</div>
+          <div class="hero-trust-item"><i class="fa-solid fa-circle-check" style="color: var(--success-green);"></i> 95% Success Rate</div>
+          <div class="hero-trust-item"><i class="fa-solid fa-circle-check" style="color: var(--success-green);"></i> Free Consultation</div>
         </div>
       </div>
       <div class="hero-right">
-        <div class="hero-right-icon fade-up">⚖️</div>
+        <div class="hero-right-icon fade-up"><i class="fa-solid fa-scale-balanced"></i></div>
         <div class="hero-right-title fade-up delay-1">15+ Years</div>
         <div class="hero-right-subtitle fade-up delay-2">of Legal Excellence</div>
         <div class="hero-pills fade-up delay-2">
@@ -1299,19 +1311,19 @@
   <section class="stats-bar">
     <div class="container stats-grid">
       <div class="stat-item fade-up">
-        <div class="stat-number">⚖️ <span class="counter" data-target="500">0</span>+</div>
+        <div class="stat-number"><i class="fa-solid fa-scale-balanced" style="font-size: 0.8em; margin-right: 5px;"></i><span class="counter" data-target="500">0</span>+</div>
         <div class="stat-label">Cases Won</div>
       </div>
       <div class="stat-item fade-up delay-1">
-        <div class="stat-number">👨💼 <span class="counter" data-target="15">0</span>+</div>
+        <div class="stat-number"><i class="fa-solid fa-user-tie" style="font-size: 0.8em; margin-right: 5px;"></i><span class="counter" data-target="15">0</span>+</div>
         <div class="stat-label">Expert Attorneys</div>
       </div>
       <div class="stat-item fade-up delay-2">
-        <div class="stat-number">⭐ <span class="counter" data-target="4.9">0</span></div>
+        <div class="stat-number"><i class="fa-solid fa-star" style="font-size: 0.8em; margin-right: 5px;"></i><span class="counter" data-target="4.9">0</span></div>
         <div class="stat-label">Client Rating</div>
       </div>
       <div class="stat-item fade-up delay-1">
-        <div class="stat-number">🏆 <span class="counter" data-target="15">0</span>+</div>
+        <div class="stat-number"><i class="fa-solid fa-trophy" style="font-size: 0.8em; margin-right: 5px;"></i><span class="counter" data-target="15">0</span>+</div>
         <div class="stat-label">Years Experience</div>
       </div>
     </div>
@@ -1326,7 +1338,7 @@
       </div>
       <div class="grid-3">
         <div class="practice-card fade-up">
-          <div class="pc-icon">🔒</div>
+          <div class="pc-icon"><i class="fa-solid fa-lock" style="color: var(--accent-gold);"></i></div>
           <h3 class="pc-title">Criminal Defense</h3>
           <p class="pc-desc">Expert defense representation for all criminal matters and charges.</p>
           <div class="pc-meta">
@@ -1335,7 +1347,7 @@
           </div>
         </div>
         <div class="practice-card fade-up delay-1">
-          <div class="pc-icon">🏠</div>
+          <div class="pc-icon"><i class="fa-solid fa-house" style="color: var(--accent-gold);"></i></div>
           <h3 class="pc-title">Property Law</h3>
           <p class="pc-desc">Complete legal assistance for property disputes and registration.</p>
           <div class="pc-meta">
@@ -1344,7 +1356,7 @@
           </div>
         </div>
         <div class="practice-card fade-up delay-2">
-          <div class="pc-icon">👨👩👧</div>
+          <div class="pc-icon"><i class="fa-solid fa-users" style="color: var(--accent-gold);"></i></div>
           <h3 class="pc-title">Family Law</h3>
           <p class="pc-desc">Compassionate guidance through divorce, custody, and family matters.</p>
           <div class="pc-meta">
@@ -1353,7 +1365,7 @@
           </div>
         </div>
         <div class="practice-card fade-up">
-          <div class="pc-icon">🏢</div>
+          <div class="pc-icon"><i class="fa-solid fa-building" style="color: var(--accent-gold);"></i></div>
           <h3 class="pc-title">Corporate Law</h3>
           <p class="pc-desc">Business formation, complex contracts, and corporate governance.</p>
           <div class="pc-meta">
@@ -1362,7 +1374,7 @@
           </div>
         </div>
         <div class="practice-card fade-up delay-1">
-          <div class="pc-icon">📋</div>
+          <div class="pc-icon"><i class="fa-solid fa-clipboard-list" style="color: var(--accent-gold);"></i></div>
           <h3 class="pc-title">Civil Litigation</h3>
           <p class="pc-desc">Aggressive representation in civil disputes and legal proceedings.</p>
           <div class="pc-meta">
@@ -1371,7 +1383,7 @@
           </div>
         </div>
         <div class="practice-card fade-up delay-2">
-          <div class="pc-icon">🛡️</div>
+          <div class="pc-icon"><i class="fa-solid fa-shield-halved" style="color: var(--accent-gold);"></i></div>
           <h3 class="pc-title">Consumer Protection</h3>
           <p class="pc-desc">Fighting for consumer rights against fraud and unfair practices.</p>
           <div class="pc-meta">
@@ -1396,10 +1408,10 @@
           areas, ensuring our clients receive comprehensive and strategic legal solutions.</p>
 
         <div class="about-list">
-          <div class="about-list-item">✅ Free Initial Consultation</div>
-          <div class="about-list-item">✅ No Win No Fee Policy</div>
-          <div class="about-list-item">✅ 24/7 Emergency Support</div>
-          <div class="about-list-item">✅ 95% Case Success Rate</div>
+          <div class="about-list-item"><i class="fa-solid fa-check" style="color: var(--success-green);"></i> Free Initial Consultation</div>
+          <div class="about-list-item"><i class="fa-solid fa-check" style="color: var(--success-green);"></i> No Win No Fee Policy</div>
+          <div class="about-list-item"><i class="fa-solid fa-check" style="color: var(--success-green);"></i> 24/7 Emergency Support</div>
+          <div class="about-list-item"><i class="fa-solid fa-check" style="color: var(--success-green);"></i> 95% Case Success Rate</div>
         </div>
         <a href="#contact" class="btn btn-navy">Book Free Consultation →</a>
       </div>
@@ -1438,7 +1450,7 @@
       </div>
       <div class="grid-3">
         <div class="attorney-card fade-up">
-          <div class="attorney-top">👨💼</div>
+          <div class="attorney-top"><img src="https://unsplash.com/photos/sT2gZWc0oMI/download?w=800" alt="Advocate Suresh Reddy"></div>
           <div class="attorney-bottom">
             <h3 class="attorney-name">Advocate Suresh Reddy</h3>
             <div class="attorney-desig">Senior Criminal Defense Attorney</div>
@@ -1455,7 +1467,7 @@
           </div>
         </div>
         <div class="attorney-card fade-up delay-1">
-          <div class="attorney-top">👩💼</div>
+          <div class="attorney-top"><img src="https://unsplash.com/photos/hODuXSsWzjQ/download?w=800" alt="Advocate Priya Sharma"></div>
           <div class="attorney-bottom">
             <h3 class="attorney-name">Advocate Priya Sharma</h3>
             <div class="attorney-desig">Family Law Expert</div>
@@ -1472,7 +1484,7 @@
           </div>
         </div>
         <div class="attorney-card fade-up delay-2">
-          <div class="attorney-top">👨💼</div>
+          <div class="attorney-top"><img src="https://unsplash.com/photos/rF6CFYdcl7w/download?w=800" alt="Advocate Karthik Rao"></div>
           <div class="attorney-bottom">
             <h3 class="attorney-name">Advocate Karthik Rao</h3>
             <div class="attorney-desig">Corporate Law Specialist</div>
@@ -1501,7 +1513,7 @@
       </div>
       <div class="grid-2">
         <div class="case-card fade-up">
-          <div class="case-area">🔒 Criminal Defense</div>
+          <div class="case-area"><i class="fa-solid fa-lock" style="margin-right: 5px;"></i>Criminal Defense</div>
           <h3 class="case-title">State vs Client - Acquittal</h3>
           <p class="case-desc">Successfully defended client against serious criminal charges through meticulous evidence
             analysis.</p>
@@ -1511,7 +1523,7 @@
           </div>
         </div>
         <div class="case-card fade-up delay-1">
-          <div class="case-area">🏠 Property Dispute</div>
+          <div class="case-area"><i class="fa-solid fa-house" style="margin-right: 5px;"></i>Property Dispute</div>
           <h3 class="case-title">Land Acquisition Case</h3>
           <p class="case-desc">Recovered ₹2.5 Cr commercial property wrongfully acquired by a major builder.</p>
           <div class="case-bottom">
@@ -1520,7 +1532,7 @@
           </div>
         </div>
         <div class="case-card fade-up">
-          <div class="case-area">👨👩👧 Family Law</div>
+          <div class="case-area"><i class="fa-solid fa-users" style="margin-right: 5px;"></i>Family Law</div>
           <h3 class="case-title">Child Custody Case</h3>
           <p class="case-desc">Secured full custody rights and appropriate maintenance for a single parent.</p>
           <div class="case-bottom">
@@ -1529,7 +1541,7 @@
           </div>
         </div>
         <div class="case-card fade-up delay-1">
-          <div class="case-area">🏢 Corporate Dispute</div>
+          <div class="case-area"><i class="fa-solid fa-building" style="margin-right: 5px;"></i>Corporate Dispute</div>
           <h3 class="case-title">Contract Breach - ₹1.8 Cr</h3>
           <p class="case-desc">Won full compensation for a major contract breach case involving multinational entities.
           </p>
@@ -1554,7 +1566,9 @@
           <div class="test-quote">"</div>
           <p class="test-text">LegalEdge fought my criminal case with full dedication. Their preparation was unmatched
             and resulted in a full acquittal. Truly grateful!</p>
-          <div class="test-stars">⭐⭐⭐⭐⭐</div>
+          <div class="test-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
           <div class="test-author">— Ramesh K., Hyderabad</div>
           <div class="test-case">Criminal Defense</div>
         </div>
@@ -1562,7 +1576,9 @@
           <div class="test-quote">"</div>
           <p class="test-text">Recovered my commercial property worth ₹2 Cr. Priya madam never gave up during the 3-year
             long battle. Extremely professional.</p>
-          <div class="test-stars">⭐⭐⭐⭐⭐</div>
+          <div class="test-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
           <div class="test-author">— Sunitha M., Secunderabad</div>
           <div class="test-case">Property Law</div>
         </div>
@@ -1570,7 +1586,9 @@
           <div class="test-quote">"</div>
           <p class="test-text">Got custody of my children. The team was compassionate, understanding, and fiercely
             protective of my family's rights.</p>
-          <div class="test-stars">⭐⭐⭐⭐⭐</div>
+          <div class="test-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
           <div class="test-author">— Vijay R., Hyderabad</div>
           <div class="test-case">Family Law</div>
         </div>
@@ -1587,27 +1605,27 @@
 
         <div class="contact-list">
           <div class="contact-item">
-            <span class="contact-icon">📍</span>
+            <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
             <span>401 Justice Tower, Banjara Hills,<br>Hyderabad - 500034</span>
           </div>
           <div class="contact-item">
-            <span class="contact-icon">📞</span>
+            <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
             <span>+91 98765 43210</span>
           </div>
           <div class="contact-item">
-            <span class="contact-icon">📧</span>
+            <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
             <span>consult@legaledge.com</span>
           </div>
           <div class="contact-item">
-            <span class="contact-icon">🕐</span>
+            <span class="contact-icon"><i class="fa-solid fa-clock"></i></span>
             <span>Mon-Sat: 9AM - 7PM</span>
           </div>
         </div>
 
         <div class="contact-trust">
-          <div class="trust-pill">🔒 Confidential</div>
-          <div class="trust-pill">⚡ 2hr Response</div>
-          <div class="trust-pill">🆓 First Visit Free</div>
+          <div class="trust-pill"><i class="fa-solid fa-lock" style="margin-right: 5px;"></i>Confidential</div>
+          <div class="trust-pill"><i class="fa-solid fa-bolt" style="margin-right: 5px;"></i>2hr Response</div>
+          <div class="trust-pill"><i class="fa-solid fa-handshake" style="margin-right: 5px;"></i>First Visit Free</div>
         </div>
       </div>
 
@@ -1629,12 +1647,12 @@
             <label class="form-label">Case Type <span class="req">*</span></label>
             <select class="form-control" required>
               <option value="" disabled selected>Select an option</option>
-              <option value="criminal">🔒 Criminal Defense</option>
-              <option value="property">🏠 Property Law</option>
-              <option value="family">👨👩👧 Family Law</option>
-              <option value="corporate">🏢 Corporate Law</option>
-              <option value="civil">📋 Civil Litigation</option>
-              <option value="consumer">🛡️ Consumer Protection</option>
+              <option value="criminal">Criminal Defense</option>
+              <option value="property">Property Law</option>
+              <option value="family">Family Law</option>
+              <option value="corporate">Corporate Law</option>
+              <option value="civil">Civil Litigation</option>
+              <option value="consumer">Consumer Protection</option>
               <option value="other">Other</option>
             </select>
           </div>
@@ -1652,7 +1670,7 @@
   <footer class="footer">
     <div class="container footer-grid">
       <div class="footer-col">
-        <div class="footer-logo-title">⚖️ LegalEdge</div>
+        <div class="footer-logo-title"><i class="fa-solid fa-scale-balanced" style="margin-right: 8px;"></i>LegalEdge</div>
         <div style="font-size: 0.8rem; margin-top: 5px; letter-spacing: 2px;">LAW FIRM</div>
         <div class="footer-bc">Bar Council Registered ✓</div>
         <div class="social-icons">
@@ -1682,10 +1700,10 @@
       <div class="footer-col">
         <h4 class="footer-title">Contact</h4>
         <ul class="footer-links">
-          <li>📍 Banjara Hills, Hyderabad</li>
-          <li>📞 +91 98765 43210</li>
-          <li>📧 consult@legaledge.com</li>
-          <li>🕐 Mon-Sat: 9AM - 7PM</li>
+          <li><i class="fa-solid fa-location-dot" style="margin-right: 8px;"></i>Banjara Hills, Hyderabad</li>
+          <li><i class="fa-solid fa-phone" style="margin-right: 8px;"></i>+91 98765 43210</li>
+          <li><i class="fa-solid fa-envelope" style="margin-right: 8px;"></i>consult@legaledge.com</li>
+          <li><i class="fa-solid fa-clock" style="margin-right: 8px;"></i>Mon-Sat: 9AM - 7PM</li>
         </ul>
       </div>
     </div>
